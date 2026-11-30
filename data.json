@@ -173,7 +173,7 @@
   "hero_title": "Betallica Casino in the UK",
   "hero_subtitle": "666% up to £4,000 + 400 FS",
   "hero_badge": "18+ | Min. £20 per deposit | Bonus terms apply",
-  "cta_text": "Explore",
+  "cta_text": "Claim Now",
   "tagline": "Your 4-stage welcome package",
   "features_list": null,
   "footer_text": "© 2026. Betallica Casino. All rights reserved",
@@ -183,7 +183,7 @@
   "register_text": "Sign Up",
   "slots_title": "Slots",
   "bonus_title": "Promotions",
-  "get_bonus_btn_text": "Claim Now",
+  "get_bonus_btn_text": "Explore",
   "redirect_link": "/play/",
   "home_name": "Betallica Casino",
   "subdomains": null,
@@ -370,8 +370,8 @@
     }
   ],
   "url": "betallicacasino.co.uk",
-  "_generated_at": "2026-11-30T12:29:47.443Z",
+  "_generated_at": "2026-11-30T12:34:45.385Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-30T12:29:48.285Z",
-  "_deploy_trigger": "tmgqrv"
+  "_last_deploy": "2026-11-30T12:34:46.005Z",
+  "_deploy_trigger": "he7dgf"
 }
